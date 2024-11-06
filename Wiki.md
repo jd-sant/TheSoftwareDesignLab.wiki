@@ -1,13 +1,21 @@
+# Reporte pruebas extremo a extremo (E2E)
+
 Bienvenidos a la wiki de TheSoftwareDesignLab!
 
-## Reporte pruebas extremo a extremo (E2E)
+## Funcionalidades bajo pruebas
 
-Para comprender las pruebas extremo a extremo (E2E) realizadas, los invitamos a revisar inicialmente las funcionalidades bajo prueba aqui.
+Enlace aqui
 
-Posteriormente, en este enlace encontrarán los escenarios definidos para pruebas.
+## Escenarios definidos para pruebas
 
-Las pruebas extremo a extremo se realizaron con dos herramientas, Cypress y Kraken.
+Enlace aqui
 
-Aquí encontrarán un reporte de ventajas y desventajas encontradas en el uso de la herramienta Cypress de acuerdo con nuestra experiencia.
+## Reporte de experiencia de herramientas utilizadas
 
-Aquí encontrarán un reporte de ventajas y desventajas encontradas en el uso de la herramienta Kraken de acuerdo con nuestra experiencia.
+### Ventajas y desventajas del uso de la herramienta Cypress
+
+Enlace
+
+### Ventajas y desventajas del uso de la herramienta Kraken
+
+Enlace
