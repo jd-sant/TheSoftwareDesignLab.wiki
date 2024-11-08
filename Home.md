@@ -4,18 +4,18 @@ Bienvenidos a la wiki de TheSoftwareDesignLab!
 
 ## Funcionalidades bajo pruebas
 
-Enlace aqui
+[[Link Text|WikiPage]]
 
 ## Escenarios definidos para pruebas
 
-Enlace aqui
+[[Escenarios de prueba]]
 
 ## Reporte de experiencia de herramientas utilizadas
 
 ### Ventajas y desventajas del uso de la herramienta Cypress
 
-Enlace
+[[Link Text|WikiPage]]
 
 ### Ventajas y desventajas del uso de la herramienta Kraken
 
-Enlace
+[[Link Text|WikiPage]]
