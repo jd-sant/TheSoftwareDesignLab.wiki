@@ -1,5 +1,3 @@
-# Reporte pruebas extremo a extremo (E2E)
-
 Bienvenidos a la wiki de TheSoftwareDesignLab!
 
 ## Funcionalidades bajo pruebas
