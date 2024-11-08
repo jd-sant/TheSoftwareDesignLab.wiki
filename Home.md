@@ -14,8 +14,8 @@ Bienvenidos a la wiki de TheSoftwareDesignLab!
 
 ### Ventajas y desventajas del uso de la herramienta Cypress
 
-[[Link Text|WikiPage]]
+[[Experiencia de uso: Cypress]]
 
 ### Ventajas y desventajas del uso de la herramienta Kraken
 
-[[Link Text|WikiPage]]
+[[Experiencia de uso: Kraken]]
