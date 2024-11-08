@@ -1,4 +1,4 @@
-Bienvenidos a la wiki de TheSoftwareDesignLab!
+Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de pruebas E2E
 
 ## Funcionalidades bajo pruebas
 
