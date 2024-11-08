@@ -4,7 +4,7 @@ Bienvenidos a la wiki de TheSoftwareDesignLab!
 
 ## Funcionalidades bajo pruebas
 
-[[Link Text|WikiPage]]
+[[Funcionalidades bajo pruebas]]
 
 ## Escenarios definidos para pruebas
 
