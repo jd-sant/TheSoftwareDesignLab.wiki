@@ -1,4 +1,4 @@
-Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de pruebas E2E
+Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de nuestra experiencia utilizando pruebas E2E con Ghost
 
 ## Funcionalidades bajo pruebas
 
