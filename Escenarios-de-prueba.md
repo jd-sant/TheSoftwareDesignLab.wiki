@@ -11,6 +11,11 @@
 | | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
 | | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
 | | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
+| | Creación y edición de miembros | Positivo| Crear miembro| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
+| | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-email-invalido) |
+| | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-email-exitente) |
+| | Creación y edición de miembros | Positivo| Editar miembro| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Editar-miembro) |
+| | Creación y edición de miembros | Positivo| Borrar miembro| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Borrar-miembro) |
 
 
 > NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
