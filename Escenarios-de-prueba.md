@@ -7,7 +7,7 @@
 | PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | [PA005-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA005%E2%80%90%5BC%E2%80%90K%5D-Crear-post-con-caracteres-especiales) |
 | PA006-[C-K]  | Crear Post | Positivo | Crear post con imágenes de Unplash  | [PA006-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA006%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-post-con-im%C3%A1genes-de-Unplash) |
 | PA007-[C-K]  | Crear Post | Positivo | Crear post multilenguaje | [PA007-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA007%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-de-post-multilenguaje) |
-| | Crear Tag | Positivo | Crear una etiqueta con todos los campos diligenciados | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA002%E2%80%90%5BC%E2%80%90K%5D-Ingresar-con-contrase%C3%B1a-inv%C3%A1lida) |
+| | Crear Tag | Positivo | Crear una etiqueta con todos los campos diligenciados | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
 
 
 > NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
