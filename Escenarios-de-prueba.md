@@ -12,7 +12,7 @@
 | | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
 | | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
 | | Creación y edición de miembros | Positivo| Crear miembro| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
-| | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-email-inválido) |
+| | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-inv%C3%A1lido) |
 | | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-email-exitente) |
 | | Creación y edición de miembros | Positivo| Editar miembro| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Editar-miembro) |
 | | Creación y edición de miembros | Positivo| Borrar miembro| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Borrar-miembro) |
