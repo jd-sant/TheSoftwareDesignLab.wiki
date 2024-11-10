@@ -1,7 +1,7 @@
 | Identificador de la prueba  | Funcionalidad asociada | Tipo de escenario | Nombre del escenario | Descripción del escenario |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| PA001-[C-K]  | Registrar Usuario  | Positivo |   |  |
-| PA002-[C-K]  | Registrar Usuario  | Negativo |   |  |
+| PA001-[C-K]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
+| PA002-[C-K]  | Registrar Usuario  | Positivo | Ingresar con contraseña inválida  | [PA002-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA002%E2%80%90%5BC%E2%80%90K%5D-Ingresar-con-contrase%C3%B1a-inv%C3%A1lida) |
 | PA003-[C-K]  | Registrar Usuario  | Negativo |   |  |
 | PA004-[C-K]  | Crear Post  | Positivo | Crear post  | Para la creación de un post se deben seguir estos casos: <li> Ir a la página de Login </li><li> Iniciar sesión </li><li> Ir a la opción de nuevo post </li><li> Diligenciar el post </li><li> Ver el post publicado |
 | PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | Para la creación de un post con caracteres especiales se deben seguir estos casos: <li> Ir a la página de Login </li><li> Iniciar sesión </li><li> Ir a la opción de nuevo post </li><li> Diligenciar el post en el título y cuerpo con caracteres especiales </li><li> Ver el post publicado |
