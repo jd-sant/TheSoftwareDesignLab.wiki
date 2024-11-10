@@ -3,10 +3,10 @@
 | PA001-[C-K]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
 | PA002-[C-K]  | Registrar Usuario  | Positivo | Ingresar con contraseña inválida  | [PA002-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA002%E2%80%90%5BC%E2%80%90K%5D-Ingresar-con-contrase%C3%B1a-inv%C3%A1lida) |
 | PA003-[C-K]  | Registrar Usuario  | Negativo |   |  |
-| PA004-[C-K]  | Crear Post  | Positivo | Crear post  | Para la creación de un post se deben seguir estos casos: <li> Ir a la página de Login </li><li> Iniciar sesión </li><li> Ir a la opción de nuevo post </li><li> Diligenciar el post </li><li> Ver el post publicado |
-| PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | Para la creación de un post con caracteres especiales se deben seguir estos casos: <li> Ir a la página de Login </li><li> Iniciar sesión </li><li> Ir a la opción de nuevo post </li><li> Diligenciar el post en el título y cuerpo con caracteres especiales </li><li> Ver el post publicado |
-| PA006-[C-K]  | Crear Post | Positivo | Crear post con imágenes de Unplash  | Para la creación de un post con imágenes de unplash se deben seguir estos casos: <li> Ir a la página de Login </li><li> Iniciar sesión </li><li> Ir a la opción de nuevo post </li><li> Diligenciar el post dando click en los enlaces de unplash en el título y en el cuerpo </li><li> Ver el post publicado |
-| PA007-[C-K]  | Crear Post | Positivo | Crear post multilenguaje | Para la creación de un post multilenguaje se deben seguir estos casos: <li> Ir a la página de Login </li><li> Iniciar sesión </li><li> Ir a la opción de nuevo post </li><li> Diligenciar el post en título y cuerpo con diferentes idiomas </li><li> Ver el post publicado |
+| PA004-[C-K]  | Crear Post  | Positivo | Crear post  | [PA004-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA004%E2%80%90%5BC%E2%80%90K%5D-Crear-un-post) |
+| PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | [PA005-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA005%E2%80%90%5BC%E2%80%90K%5D-Crear-post-con-caracteres-especiales) |
+| PA006-[C-K]  | Crear Post | Positivo | Crear post con imágenes de Unplash  | [PA006-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA006%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-post-con-im%C3%A1genes-de-Unplash) |
+| PA007-[C-K]  | Crear Post | Positivo | Crear post multilenguaje | [PA007-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA007%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-de-post-multilenguaje) |
 | | Crear Tag | Positivo | Crear una etiqueta con todos los campos diligenciados | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA002%E2%80%90%5BC%E2%80%90K%5D-Ingresar-con-contrase%C3%B1a-inv%C3%A1lida) |
 
 
