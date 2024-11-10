@@ -8,9 +8,9 @@
 | PA006-[C-K]  | Crear Post | Positivo | Crear post con imágenes de Unplash  | [PA006-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA006%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-post-con-im%C3%A1genes-de-Unplash) |
 | PA007-[C-K]  | Crear Post | Positivo | Crear post multilenguaje | [PA007-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA007%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-de-post-multilenguaje) |
 | | Crear Etiquetas | Positivo | Crear una etiqueta con todos los campos diligenciados | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
-| | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
-| | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
-| | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
+| | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
+| | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
+| | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
 
 
 > NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
