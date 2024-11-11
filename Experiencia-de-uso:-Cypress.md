@@ -16,3 +16,5 @@ Debido a la previa experiencia del equipo en Cypress con la implementación de m
 * **No ejecuta en múltiples pestañas las pruebas:** Solo permite trabajar con una pestaña y una ejecución secuencial de las pruebas, evitando pruebas en paralelo o comunicación entre ejecución de pruebas. 
 
 * **Pruebas en aplicaciones de dispositivos móviles:** Aunque no lo trabajamos en el proyecto, es importante mencionar que una gran desventaja es que no puede ejecutar de forma nativa pruebas para aplicaciones móviles. Esta es una limitación significativa, especialmente considerando el crecimiento constante en el desarrollo de aplicaciones móviles, donde otras herramientas pueden ser más adecuadas para cubrir estos casos. 
+
+* **Demora en la generación de datos aleatorios o completando algunas pruebas: Aunque Cypress nos parece muy práctico y útil en la creación y la ejecución de pruebas e2e, notamos que tenía un ligero atraso realizando la prueba y en pasos como escribir datos aleatorios se veía que el programa se tomaba mucho tiempo, así como ejecutando algunos pasos de click y selección.
