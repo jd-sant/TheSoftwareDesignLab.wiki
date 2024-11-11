@@ -7,10 +7,10 @@
 | PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | [PA005-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA005%E2%80%90%5BC%E2%80%90K%5D-Crear-post-con-caracteres-especiales) |
 | PA006-[C-K]  | Crear Post | Positivo | Crear post con imágenes de Unplash  | [PA006-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA006%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-post-con-im%C3%A1genes-de-Unplash) |
 | PA007-[C-K]  | Crear Post | Positivo | Crear post multilenguaje | [PA007-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA007%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-de-post-multilenguaje) |
-| | Crear Etiquetas | Positivo | Crear una etiqueta con todos los campos diligenciados | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
-| | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
-| | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
-| | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
+| PA008-[C-K] | Crear Etiquetas | Positivo | Crear una etiqueta con todos los campos diligenciados | [PA008-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
+| PA009-[C-K] | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [PA009-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
+| PA010-[C-K] | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [PA010-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
+| PA011-[C-K] | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [PA011-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
 | | Creación y edición de miembros | Positivo| Crear miembro| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
 | | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-inv%C3%A1lido) |
 | | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [detalle](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-ya-existente) |
