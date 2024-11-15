@@ -1,25 +1,44 @@
 Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de nuestra experiencia utilizando pruebas de regresión visual (VRT) con Ghost
 
-### Versión base de Ghost: 4.5
-### Version actual de Ghost: 5.96
+## Integrantes del equipo
+
+| Apellidos   | Nombres | Email | Usuario Github |
+| ------------- | ------------- | ------------- | ------------- |
+| Rodriguez Guerrero   | Jose | jd.rodriguezg1234567@uniandes.edu.co | joserg47 |
+| Caicedo Ramirez   | Nicolas | ng.caicedo@uniandes.edu.co | ngcaicedo |
+| Santamaria Bareño  | Juan Diego | jd.santamariab1@uniandes.edu.co | jdsant |
+| Casallas   | John | j.casallasp@uniandes.edu.co | JohnFCasallas04 |
 
 ## Funcionalidades bajo pruebas
 
 [[Funcionalidades bajo pruebas]]
 
-## Escenarios definidos para pruebas
+## Total escenarios definidos
 
 [[Escenarios de prueba]]
 
-## Escenarios a ejecutar en la versión base
+## Escenarios definidos para las pruebas de regresión visual (VRT)
 
+[[Escenarios de prueba VRT]]
 
-## Reporte de experiencia de herramientas utilizadas
+## Reporte de experiencia: Ventajas y desventajas del uso de la herramienta ResembleJS con Cypress
 
-### Ventajas y desventajas del uso de la herramienta ResembleJS con Cypress
+[[Experiencia de uso: ResembleJS]]
 
-[[Experiencia de uso: Cypress]]
+## Reporte de experiencia: Ventajas y desventajas del uso de la herramienta BackstopJS con Kraken
 
-### Ventajas y desventajas del uso de la herramienta BackstopJS con Kraken
+[[Experiencia de uso: BackstopJS]]
 
-[[Experiencia de uso: Kraken]]
+## Enlace a las estrategias de prueba
+
+[[Estrategia de prueba 1]]
+
+[[Estrategia de prueba 2]]
+
+## Enlace al sistema de registro de incidencias
+
+[[Sistema de registro de incidencias]]
+
+## Video explicativo
+
+[[Video analisis VRT]]
