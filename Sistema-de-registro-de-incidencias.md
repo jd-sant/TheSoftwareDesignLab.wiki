@@ -5,5 +5,6 @@ Para acceder al sistema de registro de incidencias se puede hacer a través del 
 Aquí encuentran las credenciales que se pueden utilizar para ingresar y visualizar el sistema de registro de incidencias 
 
 **Usuario:** cepak23572@adambra.com
+
 **Contraseña:** usu4r10-*REVISOR 
 
