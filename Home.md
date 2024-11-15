@@ -2,7 +2,7 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 
 ## Entrega semana 5
 
-Aqui puedes acceder a la wiki de la entrega de la [Entrega Semana 5](Entrega Semana 5)
+Aqui puedes acceder a la wiki de la entrega de la [[Entrega Semana 5]]
 
 ## Entrega semana 6
 
