@@ -1,0 +1,24 @@
+| Identificador de la prueba  | Funcionalidad asociada | Tipo de escenario | Nombre del escenario | Descripción del escenario |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| PA001-[C-K]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
+| PA002-[C-K]  | Registrar Usuario  | Negativo | Ingresar con contraseña inválida  | [PA002-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA002%E2%80%90%5BC%E2%80%90K%5D-Ingresar-con-contrase%C3%B1a-inv%C3%A1lida) |
+| PA003-[C-K]  | Registrar Usuario  | Negativo | Ingresar con email inválido  | [PA003-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA003%E2%80%90%5BC%E2%80%90K%5D) |
+| PA004-[C-K]  | Crear Post  | Positivo | Crear post  | [PA004-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA004%E2%80%90%5BC%E2%80%90K%5D-Crear-un-post) |
+| PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | [PA005-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA005%E2%80%90%5BC%E2%80%90K%5D-Crear-post-con-caracteres-especiales) |
+| PA006-[C-K]  | Crear Post | Positivo | Crear post con imágenes de Unplash  | [PA006-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA006%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-post-con-im%C3%A1genes-de-Unplash) |
+| PA007-[C-K]  | Crear Post | Positivo | Crear post multilenguaje | [PA007-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA007%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-de-post-multilenguaje) |
+| PA008-[C-K] | Crear Etiquetas | Positivo | Crear una etiqueta con todos los campos diligenciados | [PA008-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
+| PA009-[C-K] | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [PA009-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
+| PA010-[C-K] | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [PA010-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
+| PA011-[C-K] | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [PA011-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
+| PA012-[C-K] | Creación y edición de miembros | Positivo| Crear miembro| [PA012-[C-K] ](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
+| PA013-[C-K] | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [PA013-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-inv%C3%A1lido) |
+| PA014-[C-K] | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [PA014-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-ya-existente) |
+| PA015-[C-K] | Creación y edición de miembros | Positivo| Editar miembro| [PA015-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Editar-miembro) |
+| PA016-[C-K] | Creación y edición de miembros | Positivo| Borrar miembro| [PA016-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Borrar-miembro) |
+| PA017-[C-K] | Creación de páginas | Positivo | Crear página | [PA017-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-pagina) |
+| PA018-[C-K] | Creación de páginas | Positivo | Crear página con caracteres especiales | [PA018-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-especial) |
+| PA019-[C-K] | Creación de páginas | Negativo | Crear página con título inválido | [PA019-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-invalida) |
+| PA020-[C-K] | Creación de páginas | Positivo | Crear página destacada | [PA020-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-destacada) |
+
+> NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
