@@ -1,7 +1,7 @@
-"Explicar que tal fue el uso de la herramienta"
+Esta herramienta es muy similar a pixelMatch, si no es por el nombre, se pensaria que son la misma. Hereda todas las ventajas de pixelMatch incluyendo que en la experiencia, pixelMatch lo implementamos dentro de un test de cypress, mientras que Resemble fue JavaScript puro por lo que no se vio para nada impactado por la sintaxis de Kraken.
 
 ## Puntos a favor de la experiencia de uso de 
-* **Fácil instalación en node:** solo requiere una librería adicional la cual es pngjs para la comparación de imágenes
+* **Fácil instalación en node:** no requiere uso de liberia adicional, con solo el filesystem fue suficiente para comparar las imágenes.
 
 * **Sintaxis clara:** solo se requiere el uso de una sola función, lo cual hace fácil su entendimiento 
 
