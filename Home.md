@@ -23,13 +23,13 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 
 [[Escenarios de prueba VRT]]
 
-## Reporte de experiencia: Ventajas y desventajas del uso de la herramienta ResembleJS con Cypress
+## Reporte de experiencia: Ventajas y desventajas del uso de la herramienta ResembleJS con Kraken
 
 [[Experiencia de uso: ResembleJS]]
 
-## Reporte de experiencia: Ventajas y desventajas del uso de la herramienta BackstopJS con Kraken
+## Reporte de experiencia: Ventajas y desventajas del uso de la herramienta PixelMatch con Cypress
 
-[[Experiencia de uso: BackstopJS]]
+[[Experiencia de uso: PixelMatch]]
 
 ## Enlace a las estrategias de prueba
 
