@@ -1,7 +1,7 @@
 | Identificador de la prueba  | Funcionalidad asociada | Tipo de escenario | Nombre del escenario | Descripción del escenario |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PA001-[C-K]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
-| PA002-[C-K]  | Registrar Usuario  | Negativo | Ingresar con contraseña inválida  | [PA002-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA002%E2%80%90%5BC%E2%80%90K%5D-Ingresar-con-contrase%C3%B1a-inv%C3%A1lida) |
+| PA002-[C-K]  | Crear Post  | Positivo | Crear post solo con título  | [PA002-[C-K]]() |
 | PA003-[C-K]  | Creación y edición de miembros  | Negativo | Crear miembro con campo nota inválido | [PA003-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA003%E2%80%90%5BC%E2%80%90K%5D) |
 | PA004-[C-K]  | Crear Post  | Positivo | Crear post  | [PA004-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA004%E2%80%90%5BC%E2%80%90K%5D-Crear-un-post) |
 | PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | [PA005-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA005%E2%80%90%5BC%E2%80%90K%5D-Crear-post-con-caracteres-especiales) |
