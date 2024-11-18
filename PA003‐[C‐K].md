@@ -1,12 +1,21 @@
-**Descripción:** Una vez creado el usuario administrador, ingresar con un email inválido
+**Descripción:** Crear un miembro cuya nota no cumpla con el límite de longitud de caracteres permitidos.
 
-**Funcionalidad asociada:** Registrar usuario
+**Funcionalidad Asociada:** Creación y edición de miembros.
 
-**Precondiciones:** Haber creado un usuario administrador en Ghost ([PA001-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador/_edit))
+**Precondiciones:** 
 
-**Pasos:**
-* Ingresar a la url de Ghost
-* Diligenciar el formulario con un emáil invalido y dar click en el botón de iniciar sesión
+* El usuario está autenticado y tiene permisos para crear miembros. 
 
-**Resultado esperado**
-* Visualizar un mensaje de error indicando que el email no esta registrado.
+**Pasos:** 
+
+* Ingresar al módulo de miembros desde el menú de administración.
+
+* Seleccionar el botón "New Member" para pasar al formulario de creación de miembro. 
+
+* Diligenciar el formulario de acuerdo con los datos solicitados (Nombre, Email, Label, Note) con la condición de en nota(Note) asignar un valor superior a 500 caracteres. 
+
+* Seleccionar el botón "Save" para intentar guardar el miembro a crear. 
+
+**Resultado Esperado:** 
+
+* El sistema reconoce que el valor nota(Note) no cumple con el límite de caracteres permitidos(500) y alerta al usuario a través de una mensaje en la parte inferior al textarea, por lo que no permite la creación del miembro.
