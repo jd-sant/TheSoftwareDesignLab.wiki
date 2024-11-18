@@ -44,4 +44,4 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 
 ## Video explicativo
 
-[[Video analisis VRT]]
+[Video analisis VRT](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EVLPiQUDYH9KgSYUtpQyg10BXq5bpQeQB_LpMNjvuvEAMQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=WMWeIJ)
