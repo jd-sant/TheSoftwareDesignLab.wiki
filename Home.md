@@ -33,9 +33,10 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 
 ## Enlace a las estrategias de prueba
 
-[Estrategia de prueba 1](https://uniandes-my.sharepoint.com/:w:/g/personal/ng_caicedo_uniandes_edu_co/EcDF1QTB1fpEo0VNvAKfHXIBaulG1wb4_a614LvEeK1sEQ?e=zChASV)
+[Estrategia de prueba 1](https://uniandes-my.sharepoint.com/:b:/g/personal/ng_caicedo_uniandes_edu_co/Ea10Q-Yn4B5Mm-5JRPQqdxABCNtPMMLavw0b4P-hYyN3Gw?e=psp4iw)
 
-[Estrategia de prueba 2](https://uniandes-my.sharepoint.com/:w:/g/personal/ng_caicedo_uniandes_edu_co/EWnrh3plOi1MoXUTAahTRzMBjJDjC3e89_0NG6vZavXDtQ?e=qbIaxV)
+[Estrategia de prueba 2](https://uniandes-my.sharepoint.com/:b:/g/personal/ng_caicedo_uniandes_edu_co/ER0Uprbin0tMpy2sqpVWEj8BZWBxn_mdcdEnNSn3tAZaDQ?e=PBo4Vf)
+
 
 ## Enlace al sistema de registro de incidencias
 
