@@ -8,6 +8,9 @@
 **Pasos:**
 * Ingresar a la url de Ghost
 * Diligenciar el formulario y dar click en el botón de registrar
+* Visualizar el dashboard y dar click en el boton de settings
+* Editar el título y descripción del sitio
+* Dar click en el boton de guardar
 
 **Resultado esperado**
-* Visualizar la página de dashboard
+* Visualizar el nuevo título y descripción del sitio
