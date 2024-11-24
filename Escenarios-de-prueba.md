@@ -20,5 +20,9 @@
 | PA018-[C-K] | Creación de páginas | Positivo | Crear página con caracteres especiales | [PA018-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-especial) |
 | PA019-[C-K] | Creación de páginas | Negativo | Crear página con título inválido | [PA019-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-invalida) |
 | PA020-[C-K] | Creación de páginas | Positivo | Crear página destacada | [PA020-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-destacada) |
+| *PA0XX-[C-K] | Creación y edición de miembros | Positivo | Crear miembro con nombre vacío | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-destacada) |
+| *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con múltiples puntos en email| [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-destacada) |
+| *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en nombre | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-destacada) |
+| *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en label | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-destacada) |
 
 > NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
