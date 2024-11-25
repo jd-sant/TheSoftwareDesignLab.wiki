@@ -29,6 +29,14 @@
 | *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en nombre | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-nombre) |
 | *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en label | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-label) |
 | *PA031-[C] | Creación de páginas | Positivo | Crear pagina solo con titulo | [PA031-[C]](PA031) |
-| *PA032-[C] | Creación de páginas | Positivo | Crear página normal | [PA017-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-pagina) |
+| *PA032-[C] | Creación de páginas | Positivo | Crear página normal | [PA032-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-pagina) |
+| *PA033-[C] | Creación de páginas | Positivo | Crear pagina con caracteres especiales | [PA033-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-especial) |
+| *PA034-[C] | Creación de páginas | Positivo | Crear pagina con multiples lenguajes | [PA034-[C]](PA034) |
+| *PA035-[C] | Creación de páginas | Negativo | Crear pagina con titulo de emojis | [PA035-[C]](PA035) |
+| *PA036-[C] | Creación de páginas | Negativo | Crear pagina con titulo de simbolos | [PA035-[C]](PA035) |
+| *PA037-[C] | Creación de páginas | Positivo | Crear pagina solo con contenido | [PA037-[C]](PA037) |
+| *PA038-[C] | Creación de páginas | Negativo | Crear página con título de 256 caracteres | [PA036-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-invalida) |
+| *PA039-[C] | Creación de páginas | Positivo | Crear pagina y cambiar la URL | [PA039-[C]](PA039) |
+| *PA040-[C] | Creación de páginas | Negativo | Crear pagina con excerpt de 301 caracteres | [PA040-[C]](PA040) |
 
 > NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
