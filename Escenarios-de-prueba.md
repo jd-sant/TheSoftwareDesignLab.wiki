@@ -7,6 +7,10 @@
 | PA005-[C-K]  | Crear Post  | Positivo | Crear post con caracteres especiales  | [PA005-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA005%E2%80%90%5BC%E2%80%90K%5D-Crear-post-con-caracteres-especiales) |
 | PA006-[C-K]  | Crear Post | Positivo | Crear post con imágenes de Unplash  | [PA006-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA006%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-post-con-im%C3%A1genes-de-Unplash) |
 | PA007-[C-K]  | Crear Post | Positivo | Crear post multilenguaje | [PA007-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA007%E2%80%90%5BC%E2%80%90K%5D-Creaci%C3%B3n-de-post-multilenguaje) |
+| PA00#-C | Crear Post | Negativo | Crear post con emoji como título | [PA00#-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA00%23%E2%80%90C-%E2%80%90-Crear-post-con-emoji-como-t%C3%ADtulo) |
+| PA00#-C | Crear Post | Negativo | Crear post con símbolos como título | [PA00#-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA00%23%E2%80%90C-%E2%80%90-Crear-post-con-s%C3%ADmbolos-como-t%C3%ADtulo)|
+| PA00#-C | Crear Post | Positivo | Crear post con 256 caracteres como título | [PA00#-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA00%23%E2%80%90C-%E2%80%90-Crear-un-post-con-256-caracteres-como-t%C3%ADtulo)|
+| PA00#-C | Crear Post | Positivo | Crear post y cambiar la URL |[PA00#-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA00%23%E2%80%90C-%E2%80%90-Crear-un-post-y-cambiar-la-url) |
 | PA008-[C-K] | Crear Etiquetas | Positivo | Crear una etiqueta con todos los campos diligenciados | [PA008-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
 | PA009-[C-K] | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [PA009-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
 | PA010-[C-K] | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [PA010-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
