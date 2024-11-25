@@ -5,6 +5,7 @@
 **Precondiciones:**
 
 * El usuario está autenticado y tiene permisos para crear miembros.
+
 **Pasos:** 
 
 * Ingresar al módulo de miembros desde el menú de administración.
