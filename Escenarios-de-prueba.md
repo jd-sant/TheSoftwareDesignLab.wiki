@@ -15,19 +15,15 @@
 | PA013-[C-K] | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [PA009-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
 | PA014-[C-K] | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [PA010-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
 | PA015-[C-K] | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [PA011-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
-| PA016-[C-K] | Creación y edición de miembros | Positivo| Crear miembro| [PA012-[C-K] ](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
-| PA017-[C-K] | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [PA013-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-inv%C3%A1lido) |
-| PA018-[C-K] | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [PA014-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-ya-existente) |
-| PA019-[C-K] | Creación y edición de miembros | Positivo| Editar miembro| [PA015-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Editar-miembro) |
-| PA020-[C-K] | Creación y edición de miembros | Positivo| Borrar miembro| [PA016-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Borrar-miembro) |
-| PA021-[C-K] | Creación de páginas | Positivo | Crear página | [PA017-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-pagina) |
-| PA018-[C-K] | Creación de páginas | Positivo | Crear página con caracteres especiales | [PA018-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-especial) |
-| PA019-[C-K] | Creación de páginas | Negativo | Crear página con título inválido | [PA019-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-invalida) |
-| PA020-[C-K] | Creación de páginas | Positivo | Crear página destacada | [PA020-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-destacada) |
-| *PA0XX-[C-K] | Creación y edición de miembros | Positivo | Crear miembro con nombre vacío | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-nombre-vac%C3%ADo) |
-| *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con múltiples puntos en email| [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-m%C3%BAltiples-puntos-en-email) |
-| *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en nombre | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-nombre) |
-| *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en label | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-label) |
+| *PA022-[C]/PA052-[C]/PA082-[C] | Creación y edición de miembros | Positivo| Crear miembro| [PA012-[C-K] ](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
+| *PA023-[C]/PA053-[C]/PA0-83[C] | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [PA013-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-inv%C3%A1lido) |
+| *PA024-[C]/PA054-[C]/PA084-[C] | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [PA014-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-ya-existente) |
+| *PA025-[C]/PA025-[C]/PA025-[C] | Creación y edición de miembros | Positivo| Editar miembro| [PA015-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Editar-miembro) |
+| *PA026-[C]/PA056-[C]/PA086-[C] | Creación y edición de miembros | Positivo| Borrar miembro| [PA016-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Borrar-miembro) |
+| *PA027-[C]/PA057-[C]/PA087-[C] | Creación y edición de miembros | Positivo | Crear miembro con nombre vacío | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-nombre-vac%C3%ADo) |
+| *PA028-[C]/PA058-[C]/PA088-[C] | Creación y edición de miembros | Negativo | Crear miembro con múltiples puntos en email| [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-m%C3%BAltiples-puntos-en-email) |
+| *PA029-[C]/PA059-[C]/PA089-[C] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en nombre | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-nombre) |
+| *PA030-[C]/PA060-[C]/PA090-[C] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en label | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-label) |
 | *PA031-[C] | Creación de páginas | Positivo | Crear pagina solo con titulo | [PA031-[C]](PA031) |
 | *PA032-[C] | Creación de páginas | Positivo | Crear página normal | [PA032-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-pagina) |
 | *PA033-[C] | Creación de páginas | Positivo | Crear pagina con caracteres especiales | [PA033-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-especial) |
