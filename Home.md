@@ -1,4 +1,4 @@
-# Entrega semana 6: Pruebas de regresión visual
+# Entrega semana 7: Pruebas de regresión visual
 
 Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de nuestra experiencia utilizando pruebas e2e y la estrategia de generación de datos.
 
