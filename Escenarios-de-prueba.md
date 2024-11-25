@@ -28,5 +28,7 @@
 | *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con múltiples puntos en email| [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-m%C3%BAltiples-puntos-en-email) |
 | *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en nombre | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-nombre) |
 | *PA0XX-[C-K] | Creación y edición de miembros | Negativo | Crear miembro con exceso de caracteres en label | [PA0XX-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-exceso-de-caracteres-en-label) |
+| *PA031-[C] | Creación de páginas | Positivo | Crear pagina solo con titulo | [PA031-[C](PA031) |
+| *PA032-[C] | Creación de páginas | Positivo | Crear página normal | [PA017-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-pagina) |
 
 > NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
