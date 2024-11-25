@@ -35,4 +35,4 @@
 | PA039-[C]/PA079-[C]/PA0119-[C] | Creación de páginas | Positivo | Crear pagina y cambiar la URL | [PA039-[C]/PA079-[C]/PA0119-[C]](PA039) |
 | PA040-[C]/PA080-[C]/PA0120-[C] | Creación de páginas | Negativo | Crear pagina con excerpt de 301 caracteres | [PA040-[C]/PA080-[C]/PA0120-[C]](PA040) |
 
-> NOTA: Los códigos [C-K] hacen referencia a C: Cypress y K: Kraken, a modo de ejemplo el código PAXXX-C hace referencia al escenario en Cypress y el código PAXXX-K hace referencia al escenario en Kraken.
+> NOTA: Los códigos [C] hacen referencia a C: Cypress. A modo de ejemplo el código PA001-C hace referencia al escenario número 1 usando la herramienta Cypress. Cada escenario planteado tienen tres códigos identificadores asociados a las estrategias de generación de datos usadas. El primer código corresponde al escenario de prueba utilizando datos aleatorios. El segundo código hace referencia al escenario usando estrategia de generación de datos a priori. Y el tercer código hace referencia al escenario usando una estrategia de generación de datos pseudo aleatorios dinámicos.
