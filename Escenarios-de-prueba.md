@@ -16,7 +16,7 @@
 | PA014-[C]/PA054-[C]/PA094-[C] | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [PA014-[C]/PA054-[C]/PA094-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
 | PA015-[C]/PA055-[C]/PA095-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 192 caracteres en el nombre | [PA015-[C]/PA055-[C]/PA095-[C]](PA015) |
 | PA016-[C]/PA056-[C]/PA096-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con color invalido | [PA016-[C]/PA065-[C]/PA096-[C]](PA017) |
-| PA017-[C]/PA057-[C]/PA097-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 501 caracteres en la descripción | [PA017-[C]/PA057-[C]/PA097-[C]](PA017) |
+| PA017-[C]/PA057-[C]/PA097-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 501 caracteres en la descripción | [PA017-[C]/PA057-[C]/PA097-[C]](PA016) |
 | PA018-[C]/PA058-[C]/PA098-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 192 caracteres en el slug | [PA018-[C]/PA058-[C]/PA098-[C]](PA018) |
 | PA019-[C]/PA059-[C]/PA099-[C] | Editar Etiquetas | Negativo | Borrar una etiqueta creada | [PA019-[C]/PA059-[C]/PA099-[C]](PA019) |
 | PA020-[C]/PA060-[C]/PA100-[C] | Editar Etiquetas | Positivo | Crear una etiqueta con metadata | [PA020-[C]/PA060-[C]/PA100-[C]](PA020) |
