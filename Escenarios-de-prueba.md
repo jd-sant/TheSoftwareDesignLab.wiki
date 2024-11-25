@@ -37,7 +37,7 @@
 | PA036-[C]/PA076-[C]/PA0116-[C] | Creación de páginas | Negativo | Crear pagina con titulo de simbolos | [PA036-[C]/PA076-[C]/PA0116-[C]](PA035) |
 | PA037-[C]/PA077-[C]/PA0117-[C] | Creación de páginas | Positivo | Crear pagina solo con contenido | [PA037-[C]/PA077-[C]/PA0117-[C]](PA037) |
 | PA038-[C]/PA078-[C]/PA0118-[C] | Creación de páginas | Negativo | Crear página con título de 256 caracteres | [PA038-[C]/PA078-[C]/PA0118-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-invalida) |
-| PA039-[C]/PA079-[C]/PA0119-[C] | Creación de páginas | Positivo | Crear pagina y cambiar la URL | [PA039-[C]/PA079-[C]/PA0119-[C]](PA039) |
+| PA039-[C]/PA079-[C]/PA0119-[C] | Creación de páginas | Positivo | Crear pagina y cambiar la URL | [PA039-[C]/PA079-[C]/PA0119-[C]](Crear una página con un excerpt de 301 caracteres) |
 | PA040-[C]/PA080-[C]/PA0120-[C] | Creación de páginas | Negativo | Crear pagina con excerpt de 301 caracteres | [PA040-[C]/PA080-[C]/PA0120-[C]](PA040) |
 
 > NOTA: Los códigos [C] hacen referencia a C: Cypress. A modo de ejemplo el código PA001-C hace referencia al escenario número 1 usando la herramienta Cypress. Cada escenario planteado tienen tres códigos identificadores asociados a las estrategias de generación de datos usadas. El primer código corresponde al escenario de prueba utilizando datos aleatorios. El segundo código hace referencia al escenario usando estrategia de generación de datos a priori. Y el tercer código hace referencia al escenario usando una estrategia de generación de datos pseudo aleatorios dinámicos.
