@@ -30,13 +30,13 @@
 | PA028-[C]/PA058-[C]/PA088-[C] | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [PA028-[C]/PA058-[C]/PA088-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-ya-existente) |
 | PA029-[C]/PA059-[C]/PA089-[C] | Creación y edición de miembros | Positivo| Editar miembro| [PA029-[C]/PA059-[C]/PA089-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Editar-miembro) |
 | PA030-[C]/PA060-[C]/PA090-[C] | Creación y edición de miembros | Positivo| Borrar miembro| [PA030-[C]/PA060-[C]/PA090-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Borrar-miembro) |
-| PA031-[C]/PA071-[C]/PA0111-[C] | Creación de páginas | Positivo | Crear pagina solo con titulo | [PA031-[C]/PA071-[C]/PA0111-[C]](PA031) |
+| PA031-[C]/PA071-[C]/PA0111-[C] | Creación de páginas | Positivo | Crear pagina solo con titulo | [PA031-[C]/PA071-[C]/PA0111-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-p%C3%A1gina-solo-con-el-titulo) |
 | PA032-[C]/PA072-[C]/PA0112-[C] | Creación de páginas | Positivo | Crear página normal | [PA032-[C]/PA072-[C]/PA0112-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-pagina) |
 | PA033-[C]/PA073-[C]/PA0113-[C] | Creación de páginas | Positivo | Crear pagina con caracteres especiales | [PA033-[C]/PA073-[C]/PA0113-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-especial) |
-| PA034-[C]/PA074-[C]/PA0114-[C] | Creación de páginas | Positivo | Crear pagina con multiples lenguajes | [PA034-[C]/PA074-[C]/PA0114-[C]](PA034) |
-| PA035-[C]/PA075-[C]/PA0115-[C] | Creación de páginas | Negativo | Crear pagina con titulo de emojis | [PA035-[C]/PA075-[C]/PA0115-[C]](PA035) |
-| PA036-[C]/PA076-[C]/PA0116-[C] | Creación de páginas | Negativo | Crear pagina con titulo de simbolos | [PA036-[C]/PA076-[C]/PA0116-[C]](PA035) |
-| PA037-[C]/PA077-[C]/PA0117-[C] | Creación de páginas | Positivo | Crear pagina solo con contenido | [PA037-[C]/PA077-[C]/PA0117-[C]](PA037) |
+| PA034-[C]/PA074-[C]/PA0114-[C] | Creación de páginas | Positivo | Crear pagina con multiples lenguajes | [PA034-[C]/PA074-[C]/PA0114-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-p%C3%A1gina-con-multilenguajes) |
+| PA035-[C]/PA075-[C]/PA0115-[C] | Creación de páginas | Negativo | Crear pagina con titulo de emojis | [PA035-[C]/PA075-[C]/PA0115-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-p%C3%A1gina-con-emojis-en-el-titulo) |
+| PA036-[C]/PA076-[C]/PA0116-[C] | Creación de páginas | Negativo | Crear pagina con titulo de simbolos | [PA036-[C]/PA076-[C]/PA0116-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-p%C3%A1gina-con-simbolos-en-el-titulo) |
+| PA037-[C]/PA077-[C]/PA0117-[C] | Creación de páginas | Positivo | Crear pagina solo con contenido | [PA037-[C]/PA077-[C]/PA0117-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-p%C3%A1gina-solo-con-contenido) |
 | PA038-[C]/PA078-[C]/PA0118-[C] | Creación de páginas | Negativo | Crear página con título de 256 caracteres | [PA038-[C]/PA078-[C]/PA0118-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Pagina-invalida) |
 | PA039-[C]/PA079-[C]/PA0119-[C] | Creación de páginas | Positivo | Crear pagina y cambiar la URL | [PA039-[C]/PA079-[C]/PA0119-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-p%C3%A1gina-y-cambiar-la-URL) |
 | PA040-[C]/PA080-[C]/PA0120-[C] | Creación de páginas | Negativo | Crear pagina con excerpt de 301 caracteres | [PA040-[C]/PA080-[C]/PA0120-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-p%C3%A1gina-con-un-excerpt-de-301-caracteres) |
