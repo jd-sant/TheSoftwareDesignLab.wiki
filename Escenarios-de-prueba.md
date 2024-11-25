@@ -10,15 +10,15 @@
 | PA008-[C]/PA048-[C]/PA088-[C] | Crear Post | Negativo | Crear post con símbolos como título | [PA008-[C]/PA048-[C]/PA088-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA00%23%E2%80%90C-%E2%80%90-Crear-post-con-s%C3%ADmbolos-como-t%C3%ADtulo)|
 | PA009-[C]/PA049-[C]/PA089-[C] | Crear Post | Positivo | Crear post con 256 caracteres como título | [PA009-[C]/PA049-[C]/PA089-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA00%23%E2%80%90C-%E2%80%90-Crear-un-post-con-256-caracteres-como-t%C3%ADtulo)|
 | PA010-[C]/PA050-[C]/PA090-[C] | Crear Post | Positivo | Crear post y cambiar la URL |[PA010-[C]/PA050-[C]/PA090-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA00%23%E2%80%90C-%E2%80%90-Crear-un-post-y-cambiar-la-url) |
-| PA011-[C]/PA051-[C]/PA091-[C]  | Crear Etiquetas  | Negativo | Crear una etiqueta | [PA011-[C]/PA051-[C]/PA091-[C]](PA011) |
+| PA011-[C]/PA051-[C]/PA091-[C]  | Crear Etiquetas  | Positiva| Crear una etiqueta | [PA011-[C]/PA051-[C]/PA091-[C]](PA011) |
 | PA012-[C]/PA052-[C]/PA092-[C] | Crear Etiquetas | Negativo | Crear una etiqueta sin ningún campo diligenciado | [PA012-[C]/PA052-[C]/PA092-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-sin-ning%C3%BAn-campo-diligenciado) |
 | PA013-[C]/PA053-[C]/PA093-[C] | Crear Etiquetas | Positivo | Crear una etiqueta con todos los campos diligenciados | [PA013-[C]/PA053-[C]/PA093-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-una-etiqueta-con-todos-los-campos-diligenciados) |
-| PA014-[C]/PA054-[C]/PA094-[C] | Editar Etiquetas | Negativo | Cancelar la edición de una etiqueta existente | [PA014-[C]/PA054-[C]/PA094-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
+| PA014-[C]/PA054-[C]/PA094-[C] | Editar Etiquetas | Positivo | Cancelar la edición de una etiqueta existente | [PA014-[C]/PA054-[C]/PA094-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
 | PA015-[C]/PA055-[C]/PA095-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 192 caracteres en el nombre | [PA015-[C]/PA055-[C]/PA095-[C]](PA015) |
 | PA016-[C]/PA056-[C]/PA096-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con color invalido | [PA016-[C]/PA065-[C]/PA096-[C]](PA017) |
 | PA017-[C]/PA057-[C]/PA097-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 501 caracteres en la descripción | [PA017-[C]/PA057-[C]/PA097-[C]](PA016) |
 | PA018-[C]/PA058-[C]/PA098-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 192 caracteres en el slug | [PA018-[C]/PA058-[C]/PA098-[C]](PA018) |
-| PA019-[C]/PA059-[C]/PA099-[C] | Editar Etiquetas | Negativo | Borrar una etiqueta creada | [PA019-[C]/PA059-[C]/PA099-[C]](PA019) |
+| PA019-[C]/PA059-[C]/PA099-[C] | Editar Etiquetas | Positivo | Borrar una etiqueta creada | [PA019-[C]/PA059-[C]/PA099-[C]](PA019) |
 | PA020-[C]/PA060-[C]/PA100-[C] | Editar Etiquetas | Positivo | Crear una etiqueta con metadata | [PA020-[C]/PA060-[C]/PA100-[C]](PA020) |
 | PA021-[C]/PA051-[C]/PA081-[C] | Creación y edición de miembros | Positivo| Crear miembro| [ PA021-[C]/PA051-[C]/PA081-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
 | PA022-[C]/PA052-[C]/PA0-82[C] | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [PA022-[C]/PA052-[C]/PA0-82[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-inv%C3%A1lido) |
