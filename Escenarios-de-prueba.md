@@ -20,9 +20,7 @@
 | PA018-[C]/PA058-[C]/PA098-[C] | Editar Etiquetas | Negativo | Crear una etiqueta con 192 caracteres en el slug | [PA018-[C]/PA058-[C]/PA098-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
 | PA019-[C]/PA059-[C]/PA099-[C] | Editar Etiquetas | Negativo | Borrar una etiqueta creada | [PA019-[C]/PA059-[C]/PA099-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
 | PA020-[C]/PA060-[C]/PA100-[C] | Editar Etiquetas | Positivo | Crear una etiqueta con metadata | [PA020-[C]/PA060-[C]/PA100-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Cancelar-la-edici%C3%B3n-de-una-etiqueta-existente) |
-
 | PA014-[C-K] | Editar Etiquetas | Positivo | Actualizar múltiples campos de una etiqueta existente | [PA010-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Actualizar-m%C3%BAltiples-campos-de-una-etiqueta-existente) |
-
 | *PA021-[C]/PA051-[C]/PA081-[C] | Creación y edición de miembros | Positivo| Crear miembro| [PA012-[C-K] ](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro) |
 | *PA022-[C]/PA052-[C]/PA0-82[C] | Creación y edición de miembros | Negativo| Crear miembro con email inválido| [PA013-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-inv%C3%A1lido) |
 | *PA024-[C]/PA054-[C]/PA084-[C] | Creación y edición de miembros | Negativo| Crear miembro con email ya existente| [PA014-[C-K]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-con-email-ya-existente) |
