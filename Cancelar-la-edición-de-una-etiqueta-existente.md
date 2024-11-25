@@ -15,4 +15,3 @@
 **Resultado Esperado:** 
 
 La etiqueta se borra correctamente, desaparece en la lista de etiquetas y no se muestra ni el nombre, descripción ni color asignados. 
- 
