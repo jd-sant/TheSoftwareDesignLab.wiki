@@ -1,6 +1,6 @@
 # Entrega semana 6: Pruebas de regresión visual
 
-Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de nuestra experiencia utilizando pruebas de regresión visual (VRT) con Ghost
+Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de nuestra experiencia utilizando pruebas e2e y la estrategia de generación de datos.
 
 ## Integrantes del equipo
 
