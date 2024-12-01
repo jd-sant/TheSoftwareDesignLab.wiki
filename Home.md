@@ -23,7 +23,7 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán nuestra propues
 ## Entrega final
 [Estrategia final](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_santamariab1_uniandes_edu_co/EWx7TvGuUfRAsSU-rfB1-5wB7fuUK0nBlXW-mHuy7TUn1A?e=eFhOyM)
 
-[Video]
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EZ2VIfhXuHVCoTSVoQoT-MYBS5dpsSfhnMXV7V5F5rEvMw?e=OBWn6g&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 [Escenarios de prueba](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Escenarios-de-prueba-final)
 
