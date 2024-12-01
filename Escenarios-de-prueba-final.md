@@ -23,7 +23,7 @@
 |  PA140-C | Crear y editar página  | Positivo | Crear una página normal y editarla eliminando la informacion para que este vacia  | [PA140-C](PA140) |
 |  PA141-C | Crear y editar página  | Positivo | Crear una página normal y cambiar el título a 256 caracteres  | [PA141-C](PA141) |
 |  PA142-C | Crear y editar página  | Positivo | Crear una página normal y editarla para cambiar la URL a un string de letras y numeros  | [PA142-C](PA142) |
-|  PA143-C | Crear y editar página  | Positivo | Crear una página normal y no permite caracteres especiales en la URL  | [PA143-C](PA143) |
+|  PA143-C | Crear y editar página  | Positivo | Crear una página duplicada  | [PA143-C](PA143) |
 |  PA144-C | Crear y editar página  | Positivo | Crear una página normal y no permite emojis en la URL  | [PA144-C](PA144) |
 |  PA145-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA145-C](PA145) |
 |  PA146-C | Crear y editar página  | Positivo | Crear páginas duplicadas  | [PA146-C](PA146) |
