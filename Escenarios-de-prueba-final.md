@@ -1,6 +1,17 @@
 | Identificador de la prueba  | Funcionalidad asociada | Tipo de escenario | Nombre del escenario | Descripción del escenario |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PA001-[C]/PA041-[C]/PA081-[C]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C]/PA041-[C]/PA081-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
+| | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de Label (condition: is) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-label-is)
+| | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de Label (condition: is not) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-label-is-not)
+| | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de nombre (condition: is) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-nombre-is)
+| | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de nombre (condition: contains) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-nombre-contains)
+| | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de nombre (condition: does not contain) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-nombre-does-not-contains)
+| | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de nombre (condition: starts with) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-nombre-starts-with)
+| | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de nombre (condition: ends with) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-nombre-ends-with)
+| | Creación y edición de miembros | Negativo | Crear un miembro con label en blanco | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-label-blanco)
+| | Creación y edición de miembros | Negativo | Crear un miembro sin caracteres de tipo letra en el campo nombre | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-sin-letras-nombre)
+| | Creación y edición de miembros | Negativo | Crear un miembro con caracteres de acento en el campo email | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-acento-email)
+| | Creación y edición de miembros | Negativo | Crear un miembro con caracter del tipo em dash en el campo email (dominio) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-em-dash-email)
 |   | Crear y editar página  | Positivo | Crear una página vacia  |  |
 |   | Crear y editar página  | Positivo | Crear una página normal y editarla eliminando la informacion para que este vacia  |  |
 |   | Crear y editar página  | Positivo | Crear una página normal y cambiar el título a 256 caracteres  |  |
