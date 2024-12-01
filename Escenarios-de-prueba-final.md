@@ -27,8 +27,10 @@
 |  PA144-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA144-C](PA144) |
 |  PA145-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA145-C](PA145) |
 |  PA146-C | Crear y editar página  | Positivo | Crear páginas duplicadas  | [PA146-C](PA146) |
-|  PA147-C | Configuración general  | Positivo | Cambiar la zona horaria del sitio  | [PA147-C](PA147) |
-|  PA148-C | Configuración general  | Negativo | Cambiar el lenguaje del sitio  | [PA148-C](PA148) |
-|  PA148-C | Configuración general  | Negativo | Cambiar la metadata del sitio  | [PA149-C](PA149) |
+|  PA147-C | Crear y editar página  | Positivo | Cambiar la zona horaria del sitio  | [PA147-C](PA147) |
+|  PA148-C | Configuración general  | Negativo | Cambiar la zona horaria del sitio  | [PA148-C](PA148) |
+|  PA148-C | Configuración general  | Negativo | Cambiar la lenguaje del sitio  | [PA149-C](PA149) |
+|  PA148-C | Configuración general  | Negativo | Cambiar la metadata del sitio  | [PA150-C](PA150) |
+|  PA148-C | Privacidad  | Negativo | Privatizar el sitio  | [PA150-C](PA150) |
 
 > NOTA: Los códigos [C] hacen referencia a C: Cypress. A modo de ejemplo el código PA001-C hace referencia al escenario número 1 usando la herramienta Cypress. Cada escenario planteado tienen tres códigos identificadores asociados a las estrategias de generación de datos usadas. El primer código corresponde al escenario de prueba utilizando datos aleatorios. El segundo código hace referencia al escenario usando estrategia de generación de datos a priori. Y el tercer código hace referencia al escenario usando una estrategia de generación de datos pseudo aleatorios dinámicos.
