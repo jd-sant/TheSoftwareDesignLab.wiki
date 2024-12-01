@@ -1,4 +1,4 @@
-Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de nuestra experiencia utilizando pruebas e2e y la estrategia de generación de datos.
+Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán nuestra propuesta de estrategia de pruebas, el contenido de nuestra experiencia utilizando pruebas e2e, automatizadas y manuales, así como el registro de las funcionalidades, escenarios de pruebas y la estrategia de generación de datos utilizadas.
 
 ## Integrantes del equipo
 
