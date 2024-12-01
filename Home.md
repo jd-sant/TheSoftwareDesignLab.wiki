@@ -24,12 +24,6 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 ## Estrategia de generación de datos
 [[Estrategias de generación de datos]]
 
-## Enlace a las estrategias de prueba
-
-[Estrategia de prueba 1](https://uniandes-my.sharepoint.com/:b:/g/personal/ng_caicedo_uniandes_edu_co/Ea10Q-Yn4B5Mm-5JRPQqdxABCNtPMMLavw0b4P-hYyN3Gw?e=psp4iw)
-
-[Estrategia de prueba 2](https://uniandes-my.sharepoint.com/:b:/g/personal/ng_caicedo_uniandes_edu_co/ER0Uprbin0tMpy2sqpVWEj8BZWBxn_mdcdEnNSn3tAZaDQ?e=PBo4Vf)
-
 ## Entrega final
 [Estrategia final](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_santamariab1_uniandes_edu_co/EWx7TvGuUfRAsSU-rfB1-5wB7fuUK0nBlXW-mHuy7TUn1A?e=eFhOyM)
 
