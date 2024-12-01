@@ -38,3 +38,5 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 [Video]
 
 [Escenarios de prueba](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Escenarios-de-prueba-final)
+
+[Inventario pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/jd_santamariab1_uniandes_edu_co/EQ0vOUyMVdJGhVa06aANtc8BOauYkUE79gLckBw4XlzRIA?e=WsOd8R)
