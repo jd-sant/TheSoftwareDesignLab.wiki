@@ -28,9 +28,9 @@
 |  PA146-C | Crear y editar página  | Positivo | Crear una página y cambiar la URL a emojiss  | [PA146-C](PA146) |
 |  PA147-C | Crear y editar página  | Positivo | Crear una página y cambiar la URL a un string con letras y numeros  | [PA147-C](PA147) |
 |  PA148-C | Configuración general  | Negativo | Cambiar la zona horaria del sitio  | [PA148-C](PA148) |
-|  PA148-C | Configuración general  | Negativo | Cambiar la lenguaje del sitio  | [PA149-C](PA149) |
-|  PA148-C | Configuración general  | Negativo | Cambiar la metadata del sitio  | [PA150-C](PA150) |
-|  PA148-C | Privacidad  | Negativo | Privatizar el sitio  | [PA150-C](PA150) |
+|  PA149-C | Configuración general  | Negativo | Cambiar la lenguaje del sitio  | [PA149-C](PA149) |
+|  PA150-C | Configuración general  | Negativo | Cambiar la metadata del sitio  | [PA150-C](PA150) |
+|  PA151-C | Privacidad  | Negativo | Privatizar el sitio  | [PA151-C](PA151) |
 
 ## Escenarios de prueba explorados previamente usados en VRT
 
