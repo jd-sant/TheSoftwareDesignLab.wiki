@@ -1,5 +1,3 @@
-# Entrega semana 7: Pruebas de regresión visual
-
 Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el contenido de nuestra experiencia utilizando pruebas e2e y la estrategia de generación de datos.
 
 ## Integrantes del equipo
@@ -33,7 +31,7 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 [Estrategia de prueba 2](https://uniandes-my.sharepoint.com/:b:/g/personal/ng_caicedo_uniandes_edu_co/ER0Uprbin0tMpy2sqpVWEj8BZWBxn_mdcdEnNSn3tAZaDQ?e=PBo4Vf)
 
 ## Entrega final
-[Estrategia final]
+[Estrategia final](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_santamariab1_uniandes_edu_co/EWx7TvGuUfRAsSU-rfB1-5wB7fuUK0nBlXW-mHuy7TUn1A?e=eFhOyM)
 
 [Video]
 
