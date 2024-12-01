@@ -1,6 +1,10 @@
 | Identificador de la prueba  | Funcionalidad asociada | Tipo de escenario | Nombre del escenario | Descripción del escenario |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PA001-[C]/PA041-[C]/PA081-[C]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C]/PA041-[C]/PA081-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
+|   | Crear y editar posts  | Positivo | Crear un post vacio  |  |
+|   | Crear y editar posts  | Positivo | Crear un post existente  |  |
+|   | Crear y editar posts  | Positivo | Actualizar la fecha de creación de un post  |  |
+|   | Crear y editar posts  | Positivo | Crear un post con un emoji como URL  |  |
 | | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de Label (condition: is) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-label-is)
 | | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de Label (condition: is not) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-label-is-not)
 | | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de nombre (condition: is) | [PA###-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-nombre-is)
