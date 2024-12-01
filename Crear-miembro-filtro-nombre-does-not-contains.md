@@ -20,7 +20,7 @@
 
 * Seleccionar el botón de filtro
 
-* Seleccionar filtrando por name con la condición "does not contains" y escribir un fragmento de nombre distinto al del miembro recién creado.
+* Seleccionar filtrado por name con la condición "does not contains" y escribir un fragmento de nombre distinto al del miembro recién creado.
 
 **Resultado Esperado:** 
 
