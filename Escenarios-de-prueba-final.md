@@ -24,7 +24,7 @@
 |  PA141-C | Crear y editar página  | Positivo | Crear una página normal y borrar el contenido para que este vacia | [PA141-C](PA141) |
 |  PA142-C | Crear y editar página  | Positivo | Crear una página duplicada  | [PA142-C](PA142) |
 |  PA143-C | Crear y editar página  | Positivo | Crear una página normal y cambiar la URL a otro alfabeto  | [PA143-C](PA143) |
-|  PA144-C | Crear y editar página  | Positivo | Crear una página normal y no permite emojis en la URL  | [PA144-C](PA144) |
+|  PA144-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA144-C](PA144) |
 |  PA145-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA145-C](PA145) |
 |  PA146-C | Crear y editar página  | Positivo | Crear páginas duplicadas  | [PA146-C](PA146) |
 |  PA147-C | Configuración general  | Positivo | Cambiar la zona horaria del sitio  | [PA147-C](PA147) |
