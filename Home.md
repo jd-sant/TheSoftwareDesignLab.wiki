@@ -34,5 +34,7 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 
 ## Entrega final
 [Estrategia final]
+
 [Video]
+
 [Escenarios de prueba](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Escenarios-de-prueba-final)
