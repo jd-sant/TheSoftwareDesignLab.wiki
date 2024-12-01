@@ -1,13 +1,13 @@
 | Identificador de la prueba  | Funcionalidad asociada | Tipo de escenario | Nombre del escenario | Descripción del escenario |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PA001-[C]/PA041-[C]/PA081-[C]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C]/PA041-[C]/PA081-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
-|  PA121-C | Crear y editar posts  | Negativo | Crear un post vacio  |  |
-|  PA122-C | Crear y editar posts  | Negativo | Crear un post existente  |  |
-|  PA123-C | Crear y editar posts  | Negativo | Actualizar la fecha de creación de un post  |  |
-|  PA124-C | Crear y editar posts  | Negativo | Crear un post con un emoji como URL  |  |
-|  PA125-C | Crear y editar tags  | Positivo | Crear un tag con metadata e imagenes de unplash  |  |
-|  PA126-C | Crear y editar tags  | Negativo | Crear un tag con data de X y emojis en el titulo  |  |
-|  PA127-C | Crear y editar tags  | Positivo | Crear un tag y hacer un link con el post  |  |
+|  PA121-C | Crear y editar posts  | Negativo | Crear un post vacio  | [PA121-C](PA121) |
+|  PA122-C | Crear y editar posts  | Negativo | Crear un post existente  | [PA122-C](PA122) |
+|  PA123-C | Crear y editar posts  | Negativo | Actualizar la fecha de creación de un post  | [PA123-C](PA123) |
+|  PA124-C | Crear y editar posts  | Negativo | Crear un post con un emoji como URL  | [PA124-C](PA124) |
+|  PA125-C | Crear y editar tags  | Positivo | Crear un tag con metadata e imagenes de unplash  | [PA125-C](PA125) |
+|  PA126-C | Crear y editar tags  | Negativo | Crear un tag con data de X y emojis en el titulo  | [PA126-C](PA126) |
+|  PA127-C | Crear y editar tags  | Positivo | Crear un tag y hacer un link con el post  | [PA127-C](PA127) |
 |  PA128-C | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de Label (condition: is) | [PA128-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-label-is)
 |  PA129-C | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de Label (condition: is not) | [PA129-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-label-is-not)
 |  PA130-C | Creación y edición de miembros | Positivo | Crear un miembro y buscarlo por filtrado de nombre (condition: is) | [PA130-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-filtro-nombre-is)
@@ -28,6 +28,7 @@
 |  PA145-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA145-C](PA145) |
 |  PA146-C | Crear y editar página  | Positivo | Crear páginas duplicadas  | [PA146-C](PA146) |
 |  PA147-C | Configuración general  | Positivo | Cambiar la zona horaria del sitio  | [PA147-C](PA147) |
-|  PA148-C | Configuración general  | Negativo | Cambiar la metada  | [PA148-C](PA148) |
+|  PA148-C | Configuración general  | Negativo | Cambiar el lenguaje del sitio  | [PA148-C](PA148) |
+|  PA148-C | Configuración general  | Negativo | Cambiar la metadata del sitio  | [PA149-C](PA149) |
 
 > NOTA: Los códigos [C] hacen referencia a C: Cypress. A modo de ejemplo el código PA001-C hace referencia al escenario número 1 usando la herramienta Cypress. Cada escenario planteado tienen tres códigos identificadores asociados a las estrategias de generación de datos usadas. El primer código corresponde al escenario de prueba utilizando datos aleatorios. El segundo código hace referencia al escenario usando estrategia de generación de datos a priori. Y el tercer código hace referencia al escenario usando una estrategia de generación de datos pseudo aleatorios dinámicos.
