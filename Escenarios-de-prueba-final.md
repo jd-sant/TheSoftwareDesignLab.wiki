@@ -1,6 +1,5 @@
 | Identificador de la prueba  | Funcionalidad asociada | Tipo de escenario | Nombre del escenario | Descripción del escenario |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| PA001-[C]/PA041-[C]/PA081-[C]  | Registrar Usuario  | Positivo | Crear usuario administrador  | [PA001-[C]/PA041-[C]/PA081-[C]](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/PA001%E2%80%90%5BC%E2%80%90K%5D-Crear-usuario-administrador) |
 |  PA121-C | Crear y editar posts  | Negativo | Crear un post vacio  | [PA121-C](PA121) |
 |  PA122-C | Crear y editar posts  | Negativo | Crear un post existente  | [PA122-C](PA122) |
 |  PA123-C | Crear y editar posts  | Negativo | Actualizar la fecha de creación de un post  | [PA123-C](PA123) |
