@@ -21,7 +21,7 @@
 |  PA138-C | Creación y edición de miembros | Negativo | Crear un miembro con caracter del tipo em dash en el campo email (dominio) | [PA138-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-em-dash-email)
 |  PA139-C | Crear y editar página  | Positivo | Crear una página vacia  | [PA139-C](PA139) |
 |  PA140-C | Crear y editar página  | Positivo | Crear una página normal y cambiar el título a 256 caracteres  | [PA140-C](PA140) |
-|  PA141-C | Crear y editar página  | Positivo | Crear una página normal y cambiar el título a 256 caracteres  | [PA141-C](PA141) |
+|  PA141-C | Crear y editar página  | Positivo | Crear una página normal y borrar el contenido para que este vacia | [PA141-C](PA141) |
 |  PA142-C | Crear y editar página  | Positivo | Crear una página normal y editarla para cambiar la URL a un string de letras y numeros  | [PA142-C](PA142) |
 |  PA143-C | Crear y editar página  | Positivo | Crear una página duplicada  | [PA143-C](PA143) |
 |  PA144-C | Crear y editar página  | Positivo | Crear una página normal y no permite emojis en la URL  | [PA144-C](PA144) |
