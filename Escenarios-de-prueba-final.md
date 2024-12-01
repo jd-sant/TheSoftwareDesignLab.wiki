@@ -19,15 +19,15 @@
 |  PA136-C | Creación y edición de miembros | Negativo | Crear un miembro sin caracteres de tipo letra en el campo nombre | [PA136-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-sin-letras-nombre)
 |  PA137-C | Creación y edición de miembros | Negativo | Crear un miembro con caracteres de acento en el campo email | [PA137-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-acento-email)
 |  PA138-C | Creación y edición de miembros | Negativo | Crear un miembro con caracter del tipo em dash en el campo email (dominio) | [PA138-C](https://github.com/jd-sant/TheSoftwareDesignLab/wiki/Crear-miembro-em-dash-email)
-|  PA139-C | Crear y editar página  | Positivo | Crear una página vacia  | [PA139](PA139) |
-|  PA140-C | Crear y editar página  | Positivo | Crear una página normal y editarla eliminando la informacion para que este vacia  | [PA140](PA140) |
-|  PA141-C | Crear y editar página  | Positivo | Crear una página normal y cambiar el título a 256 caracteres  | [PA141](PA141) |
-|  PA142-C | Crear y editar página  | Positivo | Crear una página normal y editarla para cambiar la URL a un string de letras y numeros  | [PA142](PA142) |
-|  PA143-C | Crear y editar página  | Positivo | Crear una página normal y no permite caracteres especiales en la URL  | [PA143](PA143) |
-|  PA144-C | Crear y editar página  | Positivo | Crear una página normal y no permite emojis en la URL  | [PA144](PA144) |
-|  PA145-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA145](PA145) |
-|  PA146-C | Crear y editar página  | Positivo | Crear páginas duplicadas  | [PA146](PA146) |
-|  PA147-C | Configuración general  | Positivo | Cambiar la zona horaria del sitio  | [PA147](PA147) |
-|  PA148-C | Configuración general  | Negativo | Cambiar la metada  | [PA148](PA148) |
+|  PA139-C | Crear y editar página  | Positivo | Crear una página vacia  | [PA139-C](PA139) |
+|  PA140-C | Crear y editar página  | Positivo | Crear una página normal y editarla eliminando la informacion para que este vacia  | [PA140-C](PA140) |
+|  PA141-C | Crear y editar página  | Positivo | Crear una página normal y cambiar el título a 256 caracteres  | [PA141-C](PA141) |
+|  PA142-C | Crear y editar página  | Positivo | Crear una página normal y editarla para cambiar la URL a un string de letras y numeros  | [PA142-C](PA142) |
+|  PA143-C | Crear y editar página  | Positivo | Crear una página normal y no permite caracteres especiales en la URL  | [PA143-C](PA143) |
+|  PA144-C | Crear y editar página  | Positivo | Crear una página normal y no permite emojis en la URL  | [PA144-C](PA144) |
+|  PA145-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA145-C](PA145) |
+|  PA146-C | Crear y editar página  | Positivo | Crear páginas duplicadas  | [PA146-C](PA146) |
+|  PA147-C | Configuración general  | Positivo | Cambiar la zona horaria del sitio  | [PA147-C](PA147) |
+|  PA148-C | Configuración general  | Negativo | Cambiar la metada  | [PA148-C](PA148) |
 
 > NOTA: Los códigos [C] hacen referencia a C: Cypress. A modo de ejemplo el código PA001-C hace referencia al escenario número 1 usando la herramienta Cypress. Cada escenario planteado tienen tres códigos identificadores asociados a las estrategias de generación de datos usadas. El primer código corresponde al escenario de prueba utilizando datos aleatorios. El segundo código hace referencia al escenario usando estrategia de generación de datos a priori. Y el tercer código hace referencia al escenario usando una estrategia de generación de datos pseudo aleatorios dinámicos.
