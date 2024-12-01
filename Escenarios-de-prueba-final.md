@@ -24,9 +24,9 @@
 |  PA142-C | Crear y editar página  | Positivo | Crear una página duplicada  | [PA142-C](PA142) |
 |  PA143-C | Crear y editar página  | Positivo | Crear una página normal y cambiar la URL a otro alfabeto  | [PA143-C](PA143) |
 |  PA144-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA144-C](PA144) |
-|  PA145-C | Crear y editar página  | Positivo | Crear una página y editar la fecha de publicación  | [PA145-C](PA145) |
-|  PA146-C | Crear y editar página  | Positivo | Crear páginas duplicadas  | [PA146-C](PA146) |
-|  PA147-C | Crear y editar página  | Positivo | Cambiar la zona horaria del sitio  | [PA147-C](PA147) |
+|  PA145-C | Crear y editar página  | Positivo | Crear una página y cambiar la URL a caracteres especiales  | [PA145-C](PA145) |
+|  PA146-C | Crear y editar página  | Positivo | Crear una página y cambiar la URL a emojiss  | [PA146-C](PA146) |
+|  PA147-C | Crear y editar página  | Positivo | Crear una página y cambiar la URL a un string con letras y numeros  | [PA147-C](PA147) |
 |  PA148-C | Configuración general  | Negativo | Cambiar la zona horaria del sitio  | [PA148-C](PA148) |
 |  PA148-C | Configuración general  | Negativo | Cambiar la lenguaje del sitio  | [PA149-C](PA149) |
 |  PA148-C | Configuración general  | Negativo | Cambiar la metadata del sitio  | [PA150-C](PA150) |
