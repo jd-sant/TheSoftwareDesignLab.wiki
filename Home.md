@@ -32,3 +32,7 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán todo el conteni
 
 [Estrategia de prueba 2](https://uniandes-my.sharepoint.com/:b:/g/personal/ng_caicedo_uniandes_edu_co/ER0Uprbin0tMpy2sqpVWEj8BZWBxn_mdcdEnNSn3tAZaDQ?e=PBo4Vf)
 
+## Entrega final
+[Estrategia final]
+[Video]
+[Escenarios]
