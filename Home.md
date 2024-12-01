@@ -15,7 +15,7 @@ Bienvenidos a la wiki de TheSoftwareDesignLab! Aqui encontrarán nuestra propues
 
 ## Total escenarios definidos
 
-[[Escenarios de prueba iniciales]]
+[[Escenarios de prueba]]
 
 ## Enlace al sistema de registro de incidencias
 
